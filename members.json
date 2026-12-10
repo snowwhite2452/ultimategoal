@@ -1,7 +1,7 @@
 {
   "groupName": "UltimateGoal",
   "subTitle": "check members",
-  "logoUrl": "Screenshot__141_-removebg-preview.png",
+  "logoUrl": "Utg.png",
   "bgVideoUrl": "",
   "bgImageUrl": "./919909625_1892669701737883_5316706765007211_n.jpg",
   "partners": [
@@ -63,6 +63,8 @@
     { "id": 43, "name": "Topfee UltimateGoal", "role": "Member", "tag": "MEMBER", "platform": "Topfee.UltimateGoal", "facebook": "https://www.facebook.com/profile.php?id=61590346418731#" },
     { "id": 44, "name": "Topone Diffstyle", "role": "Member", "tag": "MEMBER", "platform": "Topone.Diffstyle", "facebook": "https://www.facebook.com/topone.jeannette#" },
     { "id": 45, "name": "Zeryn Winterfell Layout", "role": "Member", "tag": "MEMBER", "platform": "Zeryn.Winterfell.Layout", "facebook": "https://www.facebook.com/profile.php?id=61597077150148#" },
-    { "id": 46, "name": "Ziggy Stayhigh", "role": "Member", "tag": "MEMBER", "platform": "Ziggy.Stayhigh", "facebook": "https://www.facebook.com/2iggystayh1gh#" }
+    { "id": 46, "name": "Ziggy Stayhigh", "role": "Member", "tag": "MEMBER", "platform": "Ziggy.Stayhigh", "facebook": "https://www.facebook.com/2iggystayh1gh#" },
+    { "id": 47, "name": "Jaywynn Unfair", "role": "588", "tag": "588", "platform": "Head588", "facebook": "https://www.facebook.com/J4ywynn.588" },
+    { "id": 48, "name": "Realj Unfair", "role": "588", "tag": "588", "platform": "Head588", "facebook": "https://www.facebook.com/realj.fdestyle" }
   ]
 }
