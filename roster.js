@@ -3,7 +3,7 @@ let selectedRole = 'ALL';
 let searchQuery = '';
 let siteLogoUrl = '';
 
-const roleOrder = ['Founder', 'Leader', 'Member'];
+const roleOrder = ['Founder', 'Leader', '588', 'Member'];
 
 function pad2(num) {
   return String(num).padStart(2, '0');
@@ -11,6 +11,7 @@ function pad2(num) {
 
 function formatPluralRole(role) {
   const upper = role.toUpperCase();
+  if (upper === '588') return '588';
   if (upper.endsWith('S')) return upper;
   return `${upper}S`;
 }
